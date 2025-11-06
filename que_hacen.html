@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/estilo.css">
+    <title>APIs - Tipos y Función</title>
+</head>
+<body>
+    <div id="contenedor">
+        <header id="header">
+            <h1>APIs: Interfaces de Programación de Aplicaciones</h1>
+        </header>
+        
+        <nav id="barra">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="que_hacen.html">Tipos y Función</a></li>
+                <li><a href="ejemplos.html">Casos de Uso</a></li>
+                <li><a href="autor.html">Sobre el Creador</a></li>
+            </ul>
+        </nav>
+        
+        <main id="body">
+            <div class="contenido">
+                <h2 class="titulo">Variedades de APIs: Conexión y Tipos de Arquitectura</h2>
+
+                <div class="imagen-central">
+                    <img src="IMG/rest_soap_diagrama.png" alt="Diagrama comparando las arquitecturas REST y SOAP." style="max-width: 80%; height: auto;">
+                </div>
+
+                <div class="seccion-info">
+                    <h3 class="subtitulo">¿Cómo Funciona la Comunicación?</h3>
+                    <p class="info">
+                        La mayoría de las APIs en la web utilizan el protocolo HTTP para enviar y recibir datos, generalmente en formatos como JSON o XML. La comunicación se basa en el principio de solicitud y respuesta: un sistema (el cliente) envía una petición a la API y esta, tras procesarla en el servidor, devuelve una respuesta con los datos solicitados o un mensaje de estado. Este intercambio rápido y eficiente permite que las aplicaciones se actualicen en tiempo real, desde los marcadores deportivos hasta las cotizaciones de la bolsa.
+                    </p>
+                </div>
+                
+                <div class="seccion-info">
+                    <h3 class="subtitulo">API REST: El Estándar Web (Representational State Transfer)</h3>
+                    <p class="info">
+                        REST es la arquitectura más popular para la construcción de APIs web. Su diseño es simple y se enfoca en los "recursos" (datos) que se pueden manipular usando verbos estándar de HTTP, como GET para obtener datos, POST para crear nuevos datos, PUT para modificarlos, y DELETE para eliminarlos. Las APIs REST son ligeras, rápidas y se han convertido en el estándar de facto por su sencillez y escalabilidad.
+                    </p>
+                </div>
+                
+                <div class="seccion-info">
+                    <h3 class="subtitulo">API SOAP: El Protocolo Estricto (Simple Object Access Protocol)</h3>
+                    <p class="info">
+                        A diferencia de REST, SOAP es un protocolo más rígido y estructurado. Utiliza un formato XML pesado y generalmente requiere una mayor sobrecarga de información. Aunque es más complejo y lento, SOAP ofrece un nivel de seguridad y de manejo de errores muy robusto, por lo que todavía se utiliza en entornos empresariales críticos, como los servicios financieros, donde la fiabilidad y el cumplimiento normativo son la prioridad.
+                    </p>
+                </div>
+            </div>
+        </main>
+        
+        <footer id="footer">
+            <p>
+                &copy; 2025 APIs - Sitio desarrollado por Andrea Santana | Desarrollo de Software V
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
